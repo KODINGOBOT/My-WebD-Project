@@ -1,0 +1,151 @@
+body {
+  margin: 0px;
+  background-image: url("Img/Background.jpg");
+  width: 100%;
+}
+
+.coffee-header {
+  position: fixed;
+  left: 0px;
+  right: 0px;
+  height: 100px;
+  width: 100%;
+  background-color: #312102;
+  z-index: 2;
+}
+
+.welcome {
+  color: beige;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  font-size: 30px;
+  text-align: center;
+}
+
+.div-logo {
+  height: 100%;
+  text-align: center;
+  margin: 10px;
+  float: left;
+}
+
+.logo-text {
+  display: block;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  color: White;
+}
+
+.coffee-nav {
+  float: right;
+  height: 100%;
+}
+
+.coffee-nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 18px;
+  padding-right: 20px;
+  padding-top: 12%;
+  display: inline-block;
+}
+
+.coffee-nav a:hover {
+  color: beige;
+}
+
+.site-content {
+  position: absolute;
+  top: 78px;
+  width: 100%;
+}
+
+.image-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+}
+
+.quote {
+  color: rgb(82, 64, 6);
+  font-family: "Courier New", Courier, monospace;
+  position: relative;
+  top: 10%;
+}
+
+.card-list {
+  width: 100%;
+  height: 600px;
+  background-color: bisque;
+}
+
+#product {
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  font-size: 30px;
+  color: #312102;
+}
+
+.card {
+  width: 22%;
+  background-color: #f8f7f6;
+  border-radius: 10px;
+  margin: 0.5%;
+  padding: 1%;
+  height: 450px;
+  box-shadow: 8px 8px 8px 8px rgba(37, 31, 0, 0.1);
+  float: left;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+}
+
+.order-section {
+  background-color: bisque;
+  border-radius: 15px;
+  padding-top: 20px;
+  margin: 10px 35% 100px 35%;
+  width: 30%;
+  height: 700px;
+}
+
+#order {
+  text-align: center;
+  color: purple;
+}
+.order-form {
+  width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.order-form button {
+  padding: 12px;
+  background-color: #6f4e37;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.order-form button:hover {
+  background-color: #5a3d2b;
+}
